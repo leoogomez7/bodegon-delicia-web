@@ -23,6 +23,15 @@ const Header = () => {
           <span className="font-script text-sm text-muted-foreground">Buenos Aires</span>
         </a>
 
+        <a
+          href="https://lrg-web-developer.vercel.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hidden lg:block ml-auto mr-6 text-xs text-muted-foreground hover:text-primary transition-colors"
+        >
+          Web diseñada por lrg-web-developer.vercel.app
+        </a>
+
         <nav className="hidden md:flex gap-6">
           {navLinks.map((l) => (
             <a

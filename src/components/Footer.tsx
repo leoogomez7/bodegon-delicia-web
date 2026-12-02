@@ -37,6 +37,17 @@ const Footer = () => (
 
       <div className="border-t border-background/10 mt-8 pt-6 text-center text-xs">
         © {new Date().getFullYear()} Bodegón Delicia. Todos los derechos reservados.
+        <span className="block mt-2">
+          Web diseñada por{" "}
+          <a
+            href="https://lrg-web-developer.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-2 hover:text-background transition-colors"
+          >
+            lrg-web-developer.vercel.app
+          </a>
+        </span>
       </div>
     </div>
   </footer>

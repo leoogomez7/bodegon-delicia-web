@@ -1,7 +1,7 @@
 import { Globe, Instagram } from "lucide-react";
 
 const Footer = () => (
-  <footer className="bg-foreground text-background/70 py-12">
+  <footer className="bg-foreground text-background/70 pt-12 pb-4">
     <div className="container px-4">
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
         <div>

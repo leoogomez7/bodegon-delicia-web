@@ -1,4 +1,4 @@
-import { Instagram } from "lucide-react";
+import { Globe, Instagram } from "lucide-react";
 
 const Footer = () => (
   <footer className="bg-foreground text-background/70 py-12">
@@ -37,17 +37,27 @@ const Footer = () => (
 
       <div className="border-t border-background/10 mt-8 pt-6 text-center text-xs">
         © {new Date().getFullYear()} Bodegón Delicia. Todos los derechos reservados.
-        <span className="block mt-2">
-          Web diseñada por{" "}
+        <div className="mt-2 flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+          <span>
+            Si desea realizar alguna página web, seguinos en Instagram y conocé LRG Web Developer:
+          </span>
           <a
-            href="https://lrg-web-developer.vercel.app"
+            href="https://www.instagram.com/lrg.web.developer"
             target="_blank"
             rel="noopener noreferrer"
-            className="underline underline-offset-2 hover:text-background transition-colors"
+            className="inline-flex items-center gap-1 underline underline-offset-2 hover:text-background transition-colors"
           >
-            lrg-web-developer.vercel.app
+            <Instagram size={14} /> Instagram
           </a>
-        </span>
+          <a
+            href="https://lrg-web-developer.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 underline underline-offset-2 hover:text-background transition-colors"
+          >
+            <Globe size={14} /> LRG Web Developer
+          </a>
+        </div>
       </div>
     </div>
   </footer>

@@ -16,11 +16,20 @@ const Header = () => {
   return (
     <header className="sticky top-0 z-50 bg-background/95 backdrop-blur shadow-md">
       <div className="container flex items-center justify-between py-3">
-        <a href="#inicio" className="flex flex-col leading-none">
-          <span className="font-heading text-xl md:text-2xl font-bold text-primary tracking-tight">
-            Bodegón Delicia
+        <a href="#inicio" className="flex items-center gap-3">
+          <img
+            src="/logo.png"
+            alt=""
+            width={56}
+            height={56}
+            className="h-11 w-11 shrink-0 object-contain md:h-14 md:w-14"
+          />
+          <span className="flex flex-col leading-none">
+            <span className="font-heading text-xl md:text-2xl font-bold text-primary tracking-tight">
+              Bodegón Delicia
+            </span>
+            <span className="font-script text-sm text-muted-foreground">Buenos Aires</span>
           </span>
-          <span className="font-script text-sm text-muted-foreground">Buenos Aires</span>
         </a>
 
         <a

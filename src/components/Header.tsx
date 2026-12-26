@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import logo from "../assets/logo.png";
 
 const navLinks = [
   { label: "Inicio", href: "#inicio" },
@@ -18,7 +19,7 @@ const Header = () => {
       <div className="container flex items-center justify-between py-3">
         <a href="#inicio" className="flex items-center gap-3">
           <img
-            src="/logo.png"
+            src={logo}
             alt=""
             width={56}
             height={56}

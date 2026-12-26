@@ -1,10 +1,12 @@
+import heroBackground from "../assets/hero-bg.jpg";
+
 const HeroSection = () => (
   <section
     id="inicio"
     className="relative min-h-[80vh] flex items-center justify-center text-center overflow-hidden"
   >
     <img
-      src="/hero-bg.jpg"
+      src={heroBackground}
       alt="Interior del bodegón"
       className="absolute inset-0 w-full h-full object-cover"
       width={1920}

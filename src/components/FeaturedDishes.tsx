@@ -1,8 +1,8 @@
-import milanesaImg from "@/assets/milanesa.jpg";
-import tortillaImg from "@/assets/tortilla.jpg";
-import supremaImg from "@/assets/suprema.jpg";
-import pancarneImg from "@/assets/pancarne.jpg";
-import flanImg from "@/assets/flan.jpg";
+import milanesaImg from "@/assets/milanesa.webp";
+import tortillaImg from "@/assets/tortilla.webp";
+import supremaImg from "@/assets/suprema.webp";
+import pancarneImg from "@/assets/pancarne.webp";
+import flanImg from "@/assets/flan.webp";
 
 const dishes = [
   { name: "Milanesa Napolitana Gigante", desc: "Con jamón, queso y salsa, acompañada de papas fritas", img: milanesaImg },

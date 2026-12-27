@@ -1,9 +1,9 @@
-import milanesaImg from "@/assets/milanesa.jpg";
-import tortillaImg from "@/assets/tortilla.jpg";
-import flanImg from "@/assets/flan.jpg";
-import interiorImg from "@/assets/interior.jpg";
-import fachadaImg from "@/assets/fachada.jpg";
-import cocinaImg from "@/assets/cocina.jpg";
+import milanesaImg from "@/assets/milanesa.webp";
+import tortillaImg from "@/assets/tortilla.webp";
+import flanImg from "@/assets/flan.webp";
+import interiorImg from "@/assets/interior.webp";
+import fachadaImg from "@/assets/fachada.webp";
+import cocinaImg from "@/assets/cocina.webp";
 
 const photos = [
   { src: milanesaImg, alt: "Milanesa napolitana" },

@@ -1,4 +1,4 @@
-import interiorImg from "@/assets/interior.jpg";
+import interiorImg from "@/assets/interior.webp";
 
 const NosotrosSection = () => (
   <section id="nosotros" className="py-20">

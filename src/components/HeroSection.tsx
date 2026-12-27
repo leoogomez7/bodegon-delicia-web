@@ -1,4 +1,4 @@
-import heroBackground from "../assets/hero-bg.jpg";
+import heroBackground from "../assets/hero-bg.webp";
 
 const HeroSection = () => (
   <section

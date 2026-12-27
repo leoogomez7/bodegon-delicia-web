@@ -1,20 +1,24 @@
 import heroBackground from "../assets/hero-bg.webp";
+import mobileHeroBackground from "../assets/hero-bg-mobile.webp";
 
 const HeroSection = () => (
   <section
     id="inicio"
     className="relative min-h-[80vh] flex items-center justify-center text-center overflow-hidden"
   >
-    <img
-      src={heroBackground}
-      alt="Interior del bodegón"
-      className="absolute inset-0 w-full h-full object-cover"
-      width={1920}
-      height={1280}
-      loading="eager"
-      fetchPriority="high"
-      decoding="async"
-    />
+    <picture className="absolute inset-0">
+      <source media="(max-width: 767px)" srcSet={mobileHeroBackground} type="image/webp" />
+      <img
+        src={heroBackground}
+        alt="Interior del bodegón"
+        className="w-full h-full object-cover"
+        width={1920}
+        height={1280}
+        loading="eager"
+        fetchPriority="high"
+        decoding="async"
+      />
+    </picture>
     <div className="absolute inset-0 bg-foreground/60" />
 
     <div className="relative z-10 container px-4 py-20 flex flex-col items-center gap-6">

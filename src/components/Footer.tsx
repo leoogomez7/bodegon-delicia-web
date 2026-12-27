@@ -12,17 +12,17 @@ const Footer = () => (
         </div>
 
         <div>
-          <h4 className="font-heading font-bold text-background mb-2">Dirección</h4>
+          <h3 className="font-heading font-bold text-background mb-2">Dirección</h3>
           <p className="text-sm">Buenos Aires, Argentina</p>
         </div>
 
         <div>
-          <h4 className="font-heading font-bold text-background mb-2">Horarios</h4>
+          <h3 className="font-heading font-bold text-background mb-2">Horarios</h3>
           <p className="text-sm">Todos los días de 8:00 – 16:00</p>
         </div>
 
         <div>
-          <h4 className="font-heading font-bold text-background mb-2">Contacto</h4>
+          <h3 className="font-heading font-bold text-background mb-2">Contacto</h3>
           <p className="text-sm">011 2222-1111</p>
           <a
             href="https://instagram.com"

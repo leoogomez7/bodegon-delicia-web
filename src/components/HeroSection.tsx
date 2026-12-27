@@ -41,7 +41,7 @@ const HeroSection = () => (
           href="#contacto"
           className="px-8 py-3 rounded-full border-2 border-primary-foreground/60 text-primary-foreground font-bold text-sm uppercase tracking-wider hover:bg-primary-foreground/10 transition-colors"
         >
-          Cómo llegar
+          Ver contacto
         </a>
       </div>
     </div>

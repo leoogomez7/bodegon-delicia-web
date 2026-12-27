@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" sizes="256x256" href="./src/assets/logo.png" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preload" href="./src/assets/hero-bg.jpg" as="image" fetchpriority="high" />
-    <title>Bodegon Delicia | Restaurante</title>
+    <title>Bodegón Delicia | Restaurante</title>
     <meta name="description" content="Bodegón Delicia, restaurante de comida casera en Buenos Aires. Disfrutá milanesas, tortillas y platos abundantes en un ambiente familiar.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://bodegon-delicia-web.vercel.app/" />
@@ -14,11 +14,27 @@
     
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://bodegon-delicia-web.vercel.app/" />
+    <meta property="og:site_name" content="Bodegón Delicia" />
+    <meta property="og:image" content="https://bodegon-delicia-web.vercel.app/favicon.png" />
+    <meta property="og:image:alt" content="Logo de Bodegón Delicia" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:image" content="https://bodegon-delicia-web.vercel.app/favicon.png" />
+    <meta name="twitter:image:alt" content="Logo de Bodegón Delicia" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Bodegón Delicia",
+      "url": "https://bodegon-delicia-web.vercel.app/"
+    }
+    </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Restaurant",
       "name": "Bodegón Delicia",
+      "image": "https://bodegon-delicia-web.vercel.app/favicon.png",
+      "logo": "https://bodegon-delicia-web.vercel.app/favicon.png",
       "address": { "@type": "PostalAddress", "streetAddress": "BS. AS", "addressLocality": "Buenos Aires", "addressRegion": "Buenos Aires", "addressCountry": "AR" },
       "telephone": "011 2222-1111",
       "servesCuisine": "Argentine",
@@ -26,13 +42,10 @@
       "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.2", "reviewCount": "700" }
     }
     </script>
-    <meta property="og:title" content="Bodegon Delicia | Restaurante">
-  <meta name="twitter:title" content="Bodegon Delicia | Restaurante">
+    <meta property="og:title" content="Bodegón Delicia | Restaurante">
+  <meta name="twitter:title" content="Bodegón Delicia | Restaurante">
   <meta property="og:description" content="Bodegón Delicia, restaurante de comida casera en Buenos Aires. Disfrutá milanesas, tortillas y platos abundantes en un ambiente familiar.">
   <meta name="twitter:description" content="Bodegón Delicia, restaurante de comida casera en Buenos Aires. Disfrutá milanesas, tortillas y platos abundantes en un ambiente familiar.">
-  <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f6d39e64-ea8f-4626-8170-6ebd23219fb7/id-preview-78fe5b99--410ac312-b44a-4742-972b-19448029e51d.lovable.app-1774500865444.png">
-  <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f6d39e64-ea8f-4626-8170-6ebd23219fb7/id-preview-78fe5b99--410ac312-b44a-4742-972b-19448029e51d.lovable.app-1774500865444.png">
-  <meta name="twitter:card" content="summary_large_image">
 </head>
   <body>
     <div id="root"></div>
